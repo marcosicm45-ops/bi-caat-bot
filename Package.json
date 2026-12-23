@@ -1,0 +1,13 @@
+
+{
+  "name": "bi-caat-bot",
+  "version": "1.0.0",
+  "description": "Bot oficial do Batalhão de Infantaria de Caatinga",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1"
+  }
+}
